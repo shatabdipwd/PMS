@@ -1,0 +1,18 @@
+There could be few changes into the database according to the latest PDS form (I took last day from your laptop)
+
+hrofficial: GovermentID        - Add
+hrofficial: RecruitementMemoNo    - Deleted
+
+hracrhistory: there is no field for "ACR years with adverse remarks"
+
+
+
+Thanking...
+
+Md. Zikrul Ahsan
+CEO
+Incitaa
+Phone: +88-04473650163
+Mobile: +88-01714001209
+http://www.incitaa.com/
+
